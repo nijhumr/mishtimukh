@@ -55,11 +55,11 @@ if (isset($_POST['submit'])) {
                     $mail->isSMTP();
                     $mail->Host = 'smtp.gmail.com';
                     $mail->SMTPAuth = true;
-                    $mail->Username = 'mahfuz251002@gmail.com';
-                    $mail->Password = 'rihvlirjhkfwicdi';
+                    $mail->Username = 'nijhum2001acharjee@gmail.com';
+                    $mail->Password = 'zqzygqfvdosigidw';
                     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
                     $mail->Port = 465;
-                    $mail->setFrom('mahfuz251002@gmail.com', 'Verification System');
+                    $mail->setFrom('nijhum2001acharjee@gmail.com', 'Verification System');
                     $mail->addAddress($email, $fullname);
 
                     $mail->isHTML(true);
